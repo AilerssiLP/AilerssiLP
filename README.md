@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AilerssiLP
-- 👀 I’m fullstack web dev
-- 👀 Main tech includes .Net, Angular.
+- 👀 Web dev, future sys admin
+- 👀 Languages .Net - C#, Angular - Typescript, Python.
 - 🌱  I was the main frontend developer of this website app - Žive Ar = (https://cherrypeak.eu/sk/projects)
 - 📫 You can contact me on my work email hokejista2000@gmail.com
 
